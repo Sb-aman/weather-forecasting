@@ -25,9 +25,7 @@ python src/predict.py        # forecast
 streamlit run app.py         # web app
 ```
 
-## Real data use karna
-Kaggle se daily weather CSV lo, columns rename karke ye banao:
-`date, temp, humidity, pressure, wind, rain_mm` -> `data/weather.csv` me rakho -> `python src/train.py`.
+
 
 ## Approach
 - Lag features (1,2,3,7 din), 7-day rolling mean, pressure change, seasonal sin/cos
