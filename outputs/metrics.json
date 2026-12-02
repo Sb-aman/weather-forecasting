@@ -1,0 +1,32 @@
+{
+  "baseline_MAE": 0.8582030178326474,
+  "temperature": {
+    "LinearRegression": {
+      "MAE": 0.7107676751916346,
+      "RMSE": 0.8904479578931442,
+      "R2": 0.9759736041602205
+    },
+    "RandomForest": {
+      "MAE": 0.7480636488340187,
+      "RMSE": 0.9393625132666253,
+      "R2": 0.9732614413151993
+    },
+    "GradientBoosting": {
+      "MAE": 0.7308413665746438,
+      "RMSE": 0.9259473747458782,
+      "R2": 0.9740197005307232
+    }
+  },
+  "rain": {
+    "LogisticRegression": {
+      "Accuracy": 0.720164609053498,
+      "F1": 0.6263736263736264
+    },
+    "RandomForest": {
+      "Accuracy": 0.7242798353909465,
+      "F1": 0.5821205821205822
+    }
+  },
+  "best_temp": "LinearRegression",
+  "best_rain": "LogisticRegression"
+}
