@@ -1,4 +1,4 @@
-"""Data ke last din ke basis par AGLE din ka forecast."""
+"""Forecast for the next day based on the data from the last day."""
 from pathlib import Path
 import joblib
 from features import load, make_features

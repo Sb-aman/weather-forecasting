@@ -1,4 +1,4 @@
-"""Train: kal ka temperature (regression) + kal baarish hogi ya nahi (classification)."""
+"""Train: Tommorow temperature (regression) + Tommorow rainfall or not! (classification)."""
 import json
 from pathlib import Path
 import joblib, numpy as np, matplotlib
