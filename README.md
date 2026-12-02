@@ -1,6 +1,6 @@
 # Weather Forecasting ML Project
 
-Kal ka **temperature** (regression) aur kal **baarish hogi ya nahi** (classification) predict karta hai.
+ Tommorow **temperature** (regression) aur Tommorow **Raifall occur or not!** (classification) predict karta hai.
 
 ## Structure
 ```
@@ -34,9 +34,7 @@ python src/predict.py        # data ke agle din ka forecast
 streamlit run app.py         # web app
 ```
 
-## Real data use karna (manual)
-Kaggle se daily weather CSV lo, columns rename karke ye banao:
-`date, temp, humidity, pressure, wind, rain_mm` -> `data/weather.csv` me rakho -> `python src/train.py`.
+
 
 ## Approach
 - Lag features (1,2,3,7 din), 7-day rolling mean, pressure change, seasonal sin/cos
@@ -44,12 +42,4 @@ Kaggle se daily weather CSV lo, columns rename karke ye banao:
 - Models: Linear/Logistic Regression, Random Forest, Gradient Boosting; best auto-select
 - Baseline: "kal = aaj" ke against compare
 
-## Viva / resume points
-- Temperature MAE ~0.7 °C (baseline 0.86 °C), R2 ~0.97
-- Rain accuracy ~72%
-- Future scope: LSTM, real API data (OpenWeather), multi-day forecast
 
-## Multi-day forecast kaise kaam karta hai
-Ek model roz agle din ke saare variables (temp, humidity, pressure, wind, rain) predict karta hai.
-Day 1 ki prediction ko input bana kar Day 2 nikalta hai, aise hi aage (recursive forecasting).
-Isliye pehle 2-3 din reliable hote hain, baad me error badhta jaata hai (error accumulation).
